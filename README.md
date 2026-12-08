@@ -1,5 +1,7 @@
 # OfferFlow · 应聘进度追踪看板
 
+> **在线访问地址（GitHub Pages）**：https://fzflz-sun.github.io/job-application-tracker/
+
 一个部署在 **GitHub Pages** 上、支持 **多平台（电脑 / 手机 / 平板）实时双向同步** 的个人求职应聘进度管理工具。
 
 ## 核心功能
@@ -32,4 +34,6 @@
 
 1. 将代码推送到您的 GitHub 仓库 `main` 分支。
 2. 进入仓库 **Settings → Pages → Build and deployment**，将 **Source** 设置为 **GitHub Actions**（或直接选择 `Deploy from a branch` → `main` / `/ (root)`）。
-3. 等待约 30 秒，即可通过 `https://<你的用户名>.github.io/<仓库名>/` 访问。
+3. 等待约 30 秒，即可通过以下网址访问：
+   - **部署站点**：https://fzflz-sun.github.io/job-application-tracker/
+   - **项目仓库**：https://github.com/Fzflz-Sun/job-application-tracker
